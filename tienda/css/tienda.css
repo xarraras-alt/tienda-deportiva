@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+    margin: 0;
+}
+
+/* ==== HEADER DIV ==== */
+.aviso {
+    background-color: #f2f2f2;
+    color: black;
+    text-align: center;
+    padding: 11px;
+}
+
+.cabecera {
+    background-color: #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2.5rem;
+    gap: 2rem;
+
+}
+
+.cabecera form {
+    flex-grow: 1;
+}
+
+.logo img {
+    width: 250px;
+    height: 33px;
+}
+
+.buscador label {
+    display: none;
+}
+
+#busqueda {
+    padding: 1.2rem;
+    border-width: 0px;
+    min-width: 65%;
+}
+
+.buscador button {
+    background-color: transparent;
+    padding: 1rem;
+    border: 0px;
+    font-size: large;
+    position: relative;
+    left: 40px;
+}
+
+/* ==== HEADER NAV ==== */
+
+.accesos a {
+    text-decoration: none;
+    color: black;
+    margin: 20px;
+}
+
+nav div {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+nav div a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+}
+
+/* ==== MAIN ==== */
