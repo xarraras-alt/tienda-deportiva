@@ -75,4 +75,25 @@ nav div a {
     color: white;
 }
 
-/* ==== MAIN ==== */
+/* ==== MAIN PROMOCION ==== */
+
+.promocion {
+    display: flex;
+    background-color: white;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+.promocion > strong {
+    display: flex;
+    flex-direction: column;
+}
+
+.codigo {
+
+}
+
+
+
+
